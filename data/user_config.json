@@ -1,0 +1,28 @@
+{
+  "tbz_template_version": "STATIC_USER_TEMPLATE_V0_7_1_REFERENCE",
+  "profile_id": "BRUNO",
+  "display_name": "Profil B",
+  "subdomain": "bruno.talentbusterz.com",
+  "mode": "initialized_beta_anonymized",
+  "requires_cv_source": true,
+  "requires_raw_or_initialization": true,
+  "allow_demo_mode": true,
+  "default_language": "fr-FR",
+  "anonymization": {
+    "privacy_mode": "beta_anonymized",
+    "public_name_policy": "use_profile_label_not_full_name",
+    "hide_contact_details": true,
+    "hide_sensitive_details_until_confirmed": true,
+    "publish_source_cv": false,
+    "publish_full_raw": false
+  },
+  "export_policy": {
+    "primary_action": "download_tbz_pack",
+    "include_cv": true,
+    "include_raw": true,
+    "include_internal_note": true,
+    "include_app_summary": true,
+    "include_offer": true,
+    "include_manifest": true
+  }
+}

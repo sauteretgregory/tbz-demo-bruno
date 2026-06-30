@@ -1,0 +1,11 @@
+{
+  "package_name": "TBZ_BRUNO_2026-06-28_v0.1_initialisation_anonymized",
+  "profile_id": "BRUNO",
+  "display_name": "Profil B",
+  "privacy_mode": "beta_anonymized",
+  "subdomain": "bruno.talentbusterz.com",
+  "created_at": "2026-06-28",
+  "source_cv_publication": "excluded_from_repo",
+  "raw_publication": "anonymized_initial_raw_only",
+  "next_step": "Uploader ces fichiers dans le repo talentbusterz-bruno puis tester une offre réelle. Conserver le CV PDF source hors repo."
+}

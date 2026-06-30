@@ -1,0 +1,258 @@
+{
+  "schema_version": "TBZ_RAW_STATIC_V0_7",
+  "profile_id": "BRUNO",
+  "display_name": "Profil B",
+  "privacy_mode": "beta_anonymized",
+  "memory_role": "Base de données locale provisoire + mémoire IA statique",
+  "created_at": "2026-06-28T00:00:00.000Z",
+  "last_updated_at": "2026-06-28T00:00:00.000Z",
+  "source_cv": {
+    "filename": "cv_source_bruno_reference.pdf",
+    "uploaded_in_static_session": false,
+    "publication_policy": "Ne pas publier le CV source réel dans le repo GitHub en phase test.",
+    "notes": "Données initialisées à partir du CV fourni et du profil LinkedIn copié par l'opérateur. Coordonnées nominatives retirées de la version publiée."
+  },
+  "identity_public": {
+    "label": "Profil B",
+    "full_name_hidden": true,
+    "location_public": "Île-de-France",
+    "languages": [
+      "Français — langue maternelle",
+      "Anglais — courant",
+      "Espagnol — courant"
+    ],
+    "personal_details_removed": [
+      "nom complet",
+      "adresse",
+      "téléphone",
+      "email",
+      "URL LinkedIn nominative",
+      "nationalité"
+    ]
+  },
+  "target_positioning": "Chef de Projet IT Senior / AMOA / Transformation SI / CRM & Data",
+  "secondary_positioning": "Consultant Senior Data / CRM / Référentiel Client / Business Analysis",
+  "validated_core": {
+    "summary": "Chef de projet IT senior et AMOA avec plus de 20 ans d’expérience dans la transformation des systèmes d’information, les projets CRM, Data, BI, référentiel client, intégration applicative et qualité des données, en environnements retail/luxe, banque, transport et télécoms.",
+    "proofs": [
+      "20+ ans d’expérience en gestion de projets IT, AMOA, CRM, Data et BI.",
+      "Pilotage d’équipes prestataires, métiers, IT et intégrateurs de 3 à 7 personnes selon les missions.",
+      "Mise en place et évolution de référentiels clients uniques : environ 600 K clients chez un acteur luxe et environ 4 M clients/prospects dans le retail omnicanal.",
+      "Mise en œuvre de règles RGPD et anonymisation de volumes importants de données clients/prospects.",
+      "Pilotage de projets Data Warehouse, datamarts, reporting financier et tableaux de bord métier.",
+      "Certification Salesforce Administrator et parcours Trailblazer Ranger."
+    ]
+  },
+  "skills": {
+    "project_management": [
+      "Pilotage de projets IT",
+      "AMOA",
+      "Cadrage fonctionnel",
+      "Analyse des besoins",
+      "Gestion planning/budget/risques",
+      "Gouvernance projet",
+      "Recette fonctionnelle / UAT",
+      "Conduite du changement",
+      "Coordination transverse",
+      "Agile / Scrum",
+      "Cycle en V"
+    ],
+    "crm_customer_data": [
+      "CRM",
+      "RCU / Référentiel Client Unique",
+      "Customer data",
+      "Clienteling",
+      "Marketing automation",
+      "Salesforce Marketing Cloud",
+      "Adobe Campaign",
+      "Parcours clients omnicanaux",
+      "Fidélité",
+      "Segmentation",
+      "RGPD",
+      "Consentement",
+      "Anonymisation"
+    ],
+    "data_bi": [
+      "SQL avancé",
+      "Data Quality",
+      "Data Warehouse",
+      "Datamarts",
+      "BI",
+      "Reporting",
+      "Power BI",
+      "BigQuery",
+      "GCP",
+      "Oracle",
+      "MS SQL Server",
+      "DB2",
+      "PeopleSoft EPM/FSCM",
+      "Datastage",
+      "ETL"
+    ],
+    "integration_si": [
+      "APIs",
+      "Webservices",
+      "Intégration applicative",
+      "Migration de données",
+      "Architecture fonctionnelle",
+      "Interfaces BI / ERP / CRM",
+      "Cegid",
+      "Arvato",
+      "Siebel",
+      "PeopleSoft"
+    ],
+    "soft_skills": [
+      "Sens de l'organisation",
+      "Relation client",
+      "Adaptabilité",
+      "Esprit analytique",
+      "Communication",
+      "Esprit d'équipe",
+      "Suivi des objectifs"
+    ]
+  },
+  "tools": [
+    "Salesforce",
+    "Salesforce Marketing Cloud",
+    "Adobe Campaign",
+    "GCP",
+    "BigQuery",
+    "Power BI",
+    "SQL",
+    "Oracle",
+    "MS SQL Server",
+    "DB2",
+    "Jira",
+    "Confluence",
+    "Monday",
+    "Abraxio",
+    "SharePoint",
+    "ClickUp",
+    "Cegid",
+    "PeopleSoft",
+    "Datastage",
+    "Quality Center",
+    "Mantis",
+    "Redmine",
+    "VBA",
+    "MS Office",
+    "Unix",
+    "Shell scripts"
+  ],
+  "experiences": [
+    {
+      "title": "IT CRM Project Manager",
+      "company": "Acteur luxe / retail",
+      "period": "Jan 2024 – aujourd’hui",
+      "location": "Paris — sur site",
+      "bullets": [
+        "Pilote une équipe prestataire de 4 ETP dans un contexte international autour d’un écosystème CRM / RCU / GCP.",
+        "Contribue à la mise en place et à l’évolution d’un référentiel client unique d’environ 600 K clients, avec amélioration de la qualité des données et réduction des doublons.",
+        "Optimise l’outil de clienteling utilisé par plus de 1000 utilisateurs en magasin.",
+        "Coordonne l’interfaçage multi-systèmes entre BI, ERP retail, réseaux sociaux et Salesforce Marketing Cloud via APIs.",
+        "Met en œuvre des règles RGPD avec anonymisation d’un volume important de clients.",
+        "Déploie un module Voice of Customer pour améliorer la compréhension de l’expérience client."
+      ]
+    },
+    {
+      "title": "Chef de Projet / AMOA CRM & Data",
+      "company": "Acteur retail omnicanal",
+      "period": "Jul 2015 – Oct 2023",
+      "location": "Paris — indépendant",
+      "bullets": [
+        "Pilote des projets CRM et Data dans un environnement retail omnicanal avec coordination des équipes métier, IT et intégrateur.",
+        "Met en place un référentiel client unique d’environ 4 M clients/prospects centralisant les données web et magasin.",
+        "Contribue à la refonte et à la cohérence globale du SI de gestion de la donnée client.",
+        "Conçoit et déploie des parcours clients omnicanaux : collecte, fidélisation, gamification, engagement web et magasin.",
+        "Implémente une solution CRM BtoC et une plateforme de marketing automation, avec optimisation du ciblage et des campagnes.",
+        "Pilote reprise, migration, mise en qualité et fiabilisation des données, incluant des règles RGPD et anonymisation.",
+        "Cadre les besoins CRM dans le cadre d’appels d’offres, participe aux critères de choix et aux soutenances.",
+        "Organise les phases de recette fonctionnelle et le suivi des anomalies avec équipes IT et prestataires."
+      ]
+    },
+    {
+      "title": "Chef de Projet / AMOA Data & BI",
+      "company": "ESN / grands comptes",
+      "period": "Jan 2012 – Jun 2015",
+      "location": "Région parisienne",
+      "bullets": [
+        "Pilote et coordonne des projets Data & BI pour des grands comptes dans les secteurs transport et luxe.",
+        "Encadre une équipe de 5 à 6 consultants pour la mise en place de solutions décisionnelles.",
+        "Conçoit et met en œuvre un Data Warehouse alimentant le pilotage opérationnel et financier, incluant 12 datamarts et plus de 200 indicateurs.",
+        "Assure l’AMOA sur des projets de reporting budgétaire et opérationnel en garantissant la qualité des données.",
+        "Intervient en redressement de projet sur un reporting comptable afin de stabiliser les livrables.",
+        "Réalise un audit de systèmes décisionnels via ateliers métiers, analyse des besoins et restitution de recommandations."
+      ]
+    },
+    {
+      "title": "Consultant décisionnel senior / Chef de Projet",
+      "company": "Banque de financement",
+      "period": "May 2006 – Dec 2011",
+      "location": "Paris — indépendant",
+      "bullets": [
+        "Pilote une partie d’un programme de transformation du SI financier incluant refonte comptable et reporting unifié.",
+        "Coordonne un dispositif nearshore avec management opérationnel de 7 développeurs et analystes.",
+        "Conçoit et pilote les évolutions d’un environnement décisionnel PeopleSoft EPM / FSCM alimentant 5 datamarts et traitant environ 1 M lignes par jour.",
+        "Met en place des solutions de reporting financier pour contrôle de gestion et directions métier.",
+        "Cadre les besoins, rédige les spécifications fonctionnelles, organise la recette et suit les anomalies.",
+        "Contribue à l’amélioration de la qualité des données et à la fiabilisation des reportings financiers."
+      ]
+    },
+    {
+      "title": "Consultant IT / Data",
+      "company": "Début de carrière — télécoms, retail, banque",
+      "period": "Jan 1996 – Apr 2006",
+      "location": "Paris",
+      "bullets": [
+        "Met en œuvre des solutions CRM, décisionnelles et d’encaissement dans des environnements internationaux.",
+        "Pilote des projets de migration de données et de transition applicative.",
+        "Développe et optimise des solutions de reporting et systèmes décisionnels.",
+        "Intervient sur des projets décisionnels et financiers : banque, contrôle de gestion, pilotage commercial, Bâle II.",
+        "Évolue progressivement vers des fonctions de coordination et de pilotage de projets IT."
+      ]
+    }
+  ],
+  "education": [
+    "DESS — Informatique — Université de Rennes I",
+    "DUT — Informatique — IUT de Vannes"
+  ],
+  "certifications": [
+    "Salesforce Certified Administrator",
+    "Salesforce Associate",
+    "Salesforce Superbadge Business Administration Specialist",
+    "Salesforce Superbadge Process Automation Specialist",
+    "Salesforce Superbadge Financial Services Cloud Specialist",
+    "Salesforce Superbadge Selling with Sales Cloud Specialist",
+    "Formations LinkedIn : Power BI, Jira, Scrum, Agile, DevOps, analyse de données marketing"
+  ],
+  "target_job_families": [
+    "Chef de Projet IT Senior / AMOA",
+    "CRM Project Manager",
+    "Data Project Manager",
+    "Business Analyst CRM/Data",
+    "Product Owner CRM/Data",
+    "Consultant Transformation SI",
+    "Consultant Senior Salesforce / CRM",
+    "Responsable Référentiel Client / Data Quality"
+  ],
+  "watch_points": [
+    "Ne pas réduire le profil à un développeur technique historique.",
+    "Clarifier le niveau exact de budget géré selon l’offre.",
+    "Clarifier le niveau de management hiérarchique vs pilotage prestataire/projet.",
+    "Ne pas sur-vendre Salesforce au-delà des certifications et projets réels.",
+    "Anonymisation bêta : ne pas publier les coordonnées ni le CV source réel."
+  ],
+  "user_memory": [],
+  "cv_usage_log": [],
+  "offer_history": [],
+  "items_removed_from_current_cv": [],
+  "deleted_from_raw": [],
+  "version_history": [
+    {
+      "version": "0.1-initialisation-anonymized",
+      "event": "initial_raw_created_from_cv_and_linkedin_paste",
+      "date": "2026-06-28",
+      "operator": "TalentBusterZ / Grégory"
+    }
+  ]
+}

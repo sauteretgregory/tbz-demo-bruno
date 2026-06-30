@@ -1,0 +1,29 @@
+{
+  "profile_id": "BRUNO",
+  "display_name": "Profil B",
+  "status": "initialized_anonymized_seed",
+  "privacy_mode": "beta_anonymized",
+  "headline": "Chef de Projet IT Senior / AMOA / Transformation SI / CRM & Data",
+  "summary_public": "Profil senior orienté pilotage de projets IT, AMOA, CRM, Data, BI, référentiel client et transformation SI, avec plus de 20 ans d’expérience en environnements retail/luxe, banque, transport et télécoms.",
+  "primary_positioning": "Chef de Projet IT Senior / AMOA / CRM & Data",
+  "secondary_positioning": "Consultant Senior Data / Transformation SI",
+  "job_families": [
+    "Chef de Projet IT Senior / AMOA",
+    "CRM Project Manager",
+    "Data Project Manager",
+    "Business Analyst CRM/Data",
+    "Product Owner CRM/Data",
+    "Consultant Transformation SI",
+    "Consultant Senior Salesforce / CRM",
+    "Responsable Référentiel Client / Data Quality"
+  ],
+  "public_proofs": [
+    "20+ ans d’expérience en gestion de projets IT, AMOA, CRM, Data et BI.",
+    "Pilotage d’équipes prestataires, métiers, IT et intégrateurs de 3 à 7 personnes selon les missions.",
+    "Mise en place et évolution de référentiels clients uniques : environ 600 K clients chez un acteur luxe et environ 4 M clients/prospects dans le retail omnicanal.",
+    "Mise en œuvre de règles RGPD et anonymisation de volumes importants de données clients/prospects.",
+    "Pilotage de projets Data Warehouse, datamarts, reporting financier et tableaux de bord métier.",
+    "Certification Salesforce Administrator et parcours Trailblazer Ranger."
+  ],
+  "anonymization_notice": "Coordonnées, nom complet, adresse, téléphone, email et lien LinkedIn retirés de la version publiée en phase test."
+}

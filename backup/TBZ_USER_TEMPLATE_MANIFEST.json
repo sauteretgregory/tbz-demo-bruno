@@ -1,0 +1,35 @@
+{
+  "template_name": "TalentBusterZ Static User Template",
+  "template_version": "0.7.1-reference",
+  "created_for": "Future static user profiles: Bruno, Nico, Berenice, Anthony, and later beta users",
+  "required_repo_files": [
+    "index.html",
+    "questions.html",
+    "robots.txt",
+    "README.md",
+    "CNAME",
+    "data/profile_seed.json",
+    "data/raw_profile_template.json",
+    "data/user_config.json"
+  ],
+  "core_rules": [
+    "No serious generation without Data Gate.",
+    "A new user must provide a CV source and initialize a RAW memory.",
+    "A returning user must provide the latest known RAW.",
+    "Static TalentBusterZ does not permanently reject data; the user decides how data is used.",
+    "RAW is the local portable database and temporary IA memory.",
+    "Every serious export must include both CV and updated RAW in the same TBZ package."
+  ],
+  "recommended_package_contents": [
+    "01_cv_candidat.doc",
+    "02_memoire_locale_RAW.json",
+    "03_note_talentbusterz.md",
+    "04_synthese_app.html",
+    "05_offre_analysee.txt",
+    "06_manifest.json"
+  ],
+  "fixes": [
+    "Added root CNAME placeholder file for GitHub Pages custom domains.",
+    "README now specifies that CNAME must be replaced per user repo."
+  ]
+}
